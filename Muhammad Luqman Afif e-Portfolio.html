@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Luqman Afif e-Portfolio</title>
+<meta name="claude:search" content="A single-page career e-portfolio for the course CSA30203 Network Security. It follows a software development student at UniSZA toward a Secure Software Developer career. It has sections for background, career exploration, network security relevance, future trends, a skills gap table, a development plan, reflection and references. Calm blue-grey layout with a side index.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#edf0f4;--panel:#fff;--ink:#14213d;--mute:#4a5873;--line:#cdd5e0;--accent:#0b6e6e;--fill:#fff1b8;--fillink:#5c4600;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1523;--panel:#16203a;--ink:#e8edf7;--mute:#a4b0c8;--line:#2b3957;--accent:#4fc4bf;--fill:#4a3c0a;--fillink:#ffe9a0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1523;--panel:#16203a;--ink:#e8edf7;--mute:#a4b0c8;--line:#2b3957;--accent:#4fc4bf;--fill:#4a3c0a;--fillink:#ffe9a0;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);max-width:1120px;margin:0 auto;gap:40px;padding:32px 20px}
+nav{position:sticky;top:24px;align-self:start;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:15px}
+nav b{display:block;font-size:19px;margin-bottom:14px;line-height:1.2}
+nav a{display:block;padding:5px 0 5px 12px;border-left:2px solid var(--line);color:var(--mute);text-decoration:none}
+nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--ink);outline:none}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,56px);font-weight:700;letter-spacing:-.02em}
+h2{font-size:28px;margin-top:0}
+h3{font-size:19px;margin-top:1.4em}
+section{background:var(--panel);border:1px solid var(--line);padding:28px 30px;margin-bottom:24px;border-radius:4px}
+.hero{background:none;border:0;padding:0 0 12px}
+.hero p{max-width:60ch;color:var(--mute);font-size:19px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:18px 0}
+dt{color:var(--mute);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:15px}
+dd{margin:0}
+p,li{max-width:72ch}
+.fill{background:var(--fill);color:var(--fillink);padding:0 4px;border-radius:2px}
+.note{border-left:4px solid var(--accent);padding:8px 14px;background:var(--bg);margin:16px 0;font-size:15.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{border-top:3px solid var(--line);padding-top:10px;font-size:15.5px}
+.card.pick{border-top-color:var(--accent)}
+.card h3{margin-top:0}
+.card dt{font-weight:700;color:var(--ink);font-size:14px;margin-top:8px}
+.card dl{display:block}
+.card dd{margin:0}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;background:var(--bg)}
+.g{font-weight:700}
+.minor{color:var(--accent)}
+.mod{color:#b36b00}
+.maj{color:#b42318}
+ol.steps{padding-left:20px}
+a{color:var(--accent)}
+footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
+@media(max-width:820px){.wrap{grid-template-columns:1fr;gap:12px}nav{position:static;display:flex;flex-wrap:wrap;gap:4px 14px}nav b{width:100%;margin-bottom:4px}nav a{border:0;padding:2px 0}section{padding:22px 18px}dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections">
+<b>Muhammad Luqman Afif</b>
+<a href="#about">About me</a><a href="#careers">Career exploration</a><a href="#selected">Selected career</a><a href="#future">Future prospects</a><a href="#skills">Skills and gaps</a><a href="#plan">Development plan</a><a href="#reflection">Reflection</a><a href="#evidence">Evidence</a>
+</nav>
+<main>
+<header class="hero">
+<h1>From building web systems to making them hard to break.</h1>
+<p>I am a software development student at UniSZA. This portfolio explores how network security shapes the career of a Secure Software Developer and sets out how I will prepare for it.</p>
+<p class="note">Draft: text highlighted like <span class="fill">[this]</span> needs your own details before submission.</p>
+</header>
+
+<section id="about">
+<h2>My academic background, interests and career direction</h2>
+<dl>
+<dt>Name</dt><dd>Muhammad Luqman Afif bin Mohamad Adha</dd>
+<dt>Matric no.</dt><dd>BTAL24083610</dd>
+<dt>University</dt><dd>Universiti Sultan Zainal Abidin (UniSZA)</dd>
+<dt>Programme</dt><dd>Bachelor of Computer Science (Software Development) with Honours, a 3.5-year programme</dd>
+<dt>Current year</dt><dd>Year 3, Semester 5</dd>
+<dt>Final year project</dt><dd>AI-Powered Past Year Question Answering Assistant</dd>
+</dl>
+<p>I study software development at UniSZA. My courses so far cover programming, databases, web development and, this semester, CSA30203 Special Topics in Computer Network Security. I have not worked in industry yet, so my experience comes from coursework and assignments: designing and querying databases and building web pages and applications <span class="fill">[name one or two real course projects]</span>.</p>
+<h3>My final year project</h3>
+<p>My final year project is the <b>AI-Powered Past Year Question Answering Assistant</b>, a web-based system for students of the Faculty of Informatics and Computing (FIK), UniSZA. Students upload past year exam questions as PDF files or type them in. The AI then identifies keywords, command words, requirements and mark allocation, and gives step-by-step answering techniques, suggested answer structures and sample answers. A Shared Question History feature lets students save and share questions with their AI-generated guides, and other FIK students can search and learn from them. An administrator manages users and reviews shared content to keep the collection reliable. The aim is to improve exam preparation and encourage knowledge sharing among FIK students.</p>
+<p>I enjoy work where I design how data is stored and how an application behaves, then check that it works. CSA30203 showed me a side I had not considered: the same systems I build are the ones attackers probe. My initial aspiration is to become a software developer who writes secure code by default.</p>
+<div class="cards">
+<div class="card"><h3>Interests</h3><p>Software development, web applications, databases, secure coding.</p></div>
+<div class="card"><h3>Technical skills</h3><p>Languages: HTML, CSS, JavaScript, PHP, Python. Database: MySQL and SQL. Tools: VS Code and Git. Also networking basics from CSA30203.</p></div>
+<div class="card"><h3>Personal skills</h3><p>Problem solving, teamwork in group assignments, learning new tools independently. <span class="fill">[keep only what is true for you]</span></p></div>
+<div class="card"><h3>Work I enjoy</h3><p>Building features, tracing why something fails, and improving it.</p></div>
+</div>
+</section>
+
+<section id="careers">
+<h2>Career exploration: three security-related pathways</h2>
+<p>I chose three roles that grow out of my software development background. The details below come from the certification bodies and OWASP guidance listed in the references. I still need to add real job advertisements (see Evidence).</p>
+<div class="cards">
+<div class="card pick"><h3>Secure Software Developer</h3><dl>
+<dt>Responsibilities</dt><dd>Builds features using secure coding: input validation, output encoding, safe authentication, dependency updates, and fixing issues found by security scans and code review.</dd>
+<dt>Technical skills</dt><dd>A main language and framework, SQL, REST APIs, OWASP Top 10, Git, HTTPS/TLS basics.</dd>
+<dt>Personal skills</dt><dd>Attention to detail, accepting code review, working with testers and security staff.</dd>
+<dt>Qualifications</dt><dd>Computing degree; ISC2 Certified in Cybersecurity (CC); CompTIA Security+; later ISC2 CSSLP.</dd>
+<dt>Industries</dt><dd>Banking and fintech, e-commerce, software houses, government systems.</dd>
+<dt>Progression</dt><dd>Junior developer, developer, senior developer or security champion, then Application Security Engineer or architect.</dd></dl></div>
+<div class="card"><h3>Web Application Security Specialist</h3><dl>
+<dt>Responsibilities</dt><dd>Tests websites and APIs for flaws such as injection, broken access control and weak sessions, writes reports, and advises developers on fixes.</dd>
+<dt>Technical skills</dt><dd>HTTP, Burp Suite, OWASP ZAP, OWASP Top 10 and ASVS, scripting.</dd>
+<dt>Personal skills</dt><dd>Persistence, clear report writing, ethics and discretion.</dd>
+<dt>Qualifications</dt><dd>Security+; Burp Suite Certified Practitioner; CEH or OSCP later.</dd>
+<dt>Industries</dt><dd>Security consultancies, banks, e-commerce, telecommunications.</dd>
+<dt>Progression</dt><dd>Junior penetration tester, web security specialist, senior tester, then security consultant or team lead.</dd></dl></div>
+<div class="card"><h3>Database Security Specialist</h3><dl>
+<dt>Responsibilities</dt><dd>Protects stored data through access control, encryption, auditing, backup security and hardening of database servers and their network exposure.</dd>
+<dt>Technical skills</dt><dd>SQL, user roles and privileges, encryption at rest and in transit, audit logging, network segmentation.</dd>
+<dt>Personal skills</dt><dd>Careful, process-minded, able to explain data risks to managers.</dd>
+<dt>Qualifications</dt><dd>Vendor database certifications (Oracle, Microsoft); Security+; CISSP much later.</dd>
+<dt>Industries</dt><dd>Finance, healthcare, government, any organisation holding personal data.</dd>
+<dt>Progression</dt><dd>Database administrator, database security specialist, data security lead or architect.</dd></dl></div>
+</div>
+</section>
+
+<section id="selected">
+<h2>My selected career: Secure Software Developer</h2>
+<h3>Why I chose it</h3>
+<p>I chose Secure Software Developer because it is the role closest to what I am already studying, so it is a realistic first step rather than a leap. Web Application Security Specialist is attractive, but I have never done security testing, and many such roles expect hands-on experience that I do not yet have. Database Security is a good fit for my database courses, but I enjoy building applications more than administering servers. As a developer I can start in a normal software job and grow toward security work from the inside.</p>
+<p><b>Link to my interests:</b> I like building web systems and working with data. This role lets me keep both and add security to them.</p>
+<p><b>Link to my academic background:</b> My degree covers programming, databases and web development, the layers a secure developer is responsible for. CSA30203 adds the network layer underneath: how data travels, what attackers can see, and which controls protect it.</p>
+<h3>Where network security appears in the role</h3>
+<div class="tw"><table>
+<tr><th>Area</th><th>Security responsibility</th><th>Network link</th></tr>
+<tr><td>Secure communication</td><td>Serve every page and API over HTTPS with current TLS; set HSTS and secure cookies.</td><td>Stops eavesdropping and man-in-the-middle attacks on logins and sessions.</td></tr>
+<tr><td>Authentication and sessions</td><td>Hash passwords, support multi-factor login, expire tokens, protect session cookies.</td><td>Session tokens cross the network on every request.</td></tr>
+<tr><td>API security</td><td>Authenticate and authorise every endpoint, validate input, apply rate limits, configure CORS.</td><td>APIs are exposed to the internet and are common attack targets.</td></tr>
+<tr><td>Application vulnerabilities</td><td>Prevent SQL injection, cross-site scripting and broken access control.</td><td>Attacks arrive as network requests; a firewall or WAF can help but does not replace secure code.</td></tr>
+<tr><td>Data protection</td><td>Encrypt sensitive data, store only what is needed, keep the database off the public network.</td><td>Segmentation keeps the database reachable only from the application server.</td></tr>
+<tr><td>Dependencies</td><td>Update libraries and check for known vulnerabilities before release.</td><td>Packages are downloaded over the network and become part of the attack surface.</td></tr>
+</table></div>
+<h3>Where this appears in my own final year project</h3>
+<p>My project is a real example of these responsibilities. Each feature creates a security question that I should be able to answer:</p>
+<div class="tw"><table>
+<tr><th>Feature</th><th>Security risk</th><th>Control I should apply</th></tr>
+<tr><td>PDF upload</td><td>Malicious or oversized files, or files that are not really PDFs</td><td>Check file type and size, rename stored files, keep uploads outside the public web folder</td></tr>
+<tr><td>User accounts and login</td><td>Weak passwords, session theft, brute-force attempts</td><td>Hash passwords, secure session cookies, limit login attempts, serve over HTTPS</td></tr>
+<tr><td>Shared Question History</td><td>Stored cross-site scripting through shared content that other students view</td><td>Encode all output, validate input, review shared content</td></tr>
+<tr><td>Search and MySQL database</td><td>SQL injection through search fields</td><td>Prepared statements, a database user with minimum privileges, database not exposed to the internet</td></tr>
+<tr><td>Administrator role</td><td>Students reaching admin functions, or admin accounts being taken over</td><td>Role-based access control checked on the server for every request</td></tr>
+<tr><td>AI service connection</td><td>Leaked API keys, questions sent to a third party, prompt injection in uploaded text</td><td>Keep keys on the server only, send only what is needed, treat uploaded text as untrusted input</td></tr>
+</table></div>
+<p>I have not yet tested my project against these risks. Doing so is the first practical step in my development plan.</p>
+</section>
+
+<section id="future">
+<h2>Future prospects and emerging developments</h2>
+<h3>1. AI-assisted coding and AI-powered applications</h3>
+<p><b>How it may change my career:</b> My own final year project, the AI-Powered Past Year Question Answering Assistant, already puts me in this space, so questions about protecting user data and securing the AI component apply directly to my work. Many developers also now write code with AI assistants. Code produced this way can contain security flaws, so a secure developer will need to review generated code carefully, not just accept it. Applications that include AI features also face new attacks such as prompt injection.</p>
+<p><b>New knowledge and skills:</b> Reviewing AI-generated code, the OWASP Top 10 for LLM applications, and using automated scanners to check my own work.</p>
+<h3>2. Software supply chain security and DevSecOps</h3>
+<p><b>How it may change my career:</b> Modern applications depend on many third-party packages. Security checks are moving into the build pipeline, so developers are expected to respond to scanner results as part of normal work.</p>
+<p><b>New knowledge and skills:</b> Git and CI/CD basics, dependency and secret scanning, and understanding software bills of materials (SBOMs).</p>
+<h3>3. Privacy and regulation in Malaysia</h3>
+<p><b>How it may change my career:</b> The Cyber Security Act 2024 and the amended Personal Data Protection Act 2010 make security and privacy a legal duty. Developers may be asked to show logging, access control and breach-ready design.</p>
+<p><b>New knowledge and skills:</b> Privacy by design, audit logging, and mapping technical controls to legal requirements. I should confirm current details on official government sources before relying on them.</p>
+</section>
+
+<section id="skills">
+<h2>My transferable skills and competency gaps</h2>
+<p>I rated myself honestly against the requirements in the previous sections. <span class="fill">[Adjust each rating and evidence line to what you can really show.]</span></p>
+<div class="tw"><table>
+<tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr>
+<tr><td>Programming</td><td>Intermediate</td><td>Programming courses and assignments <span class="fill">[project]</span></td><td class="g minor">Minor</td><td>Practise writing secure code, not only working code</td></tr>
+<tr><td>Web development</td><td>Intermediate</td><td>Web course project <span class="fill">[project / GitHub link]</span></td><td class="g minor">Minor</td><td>Learn sessions, cookies, CORS and CSP</td></tr>
+<tr><td>Database and SQL</td><td>Intermediate</td><td>Database course and design work</td><td class="g minor">Minor</td><td>Prepared statements, roles and privileges, encryption</td></tr>
+<tr><td>Networking basics</td><td>Basic</td><td>CSA30203 lectures and labs</td><td class="g mod">Moderate</td><td>TLS in practice, packet analysis, HTTP in depth</td></tr>
+<tr><td>Teamwork and communication</td><td>Developing</td><td>Group assignments <span class="fill">[example]</span></td><td class="g mod">Moderate</td><td>Code review practice, writing clear technical notes</td></tr>
+<tr><td>Secure coding and OWASP Top 10</td><td>Beginner</td><td>Introduced in CSA30203 only</td><td class="g maj">Major</td><td>Hands-on labs and fixing real vulnerabilities</td></tr>
+<tr><td>Security testing tools (Burp Suite, ZAP)</td><td>None</td><td>None yet</td><td class="g maj">Major</td><td>Learn the tools and test my own projects</td></tr>
+<tr><td>Git, CI/CD and dependency scanning</td><td>Basic (Git only)</td><td>Use of Git in my projects <span class="fill">[GitHub repository link]</span></td><td class="g mod">Moderate</td><td>Set up automated scans in a repository</td></tr>
+<tr><td>Security certification</td><td>None</td><td>None yet</td><td class="g maj">Major</td><td>ISC2 CC, then CompTIA Security+</td></tr>
+</table></div>
+</section>
+
+<section id="plan">
+<h2>My personal career development plan</h2>
+<p>Every action targets a gap from the table above. The timeline begins in January 2027.</p>
+<div class="tw"><table>
+<tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th></tr>
+<tr><td>Learn to find and fix web vulnerabilities</td><td>Complete the Apprentice-level labs on SQL injection, XSS and access control in the free PortSwigger Web Security Academy</td><td>Lab completion record and short write-ups on GitHub</td><td>Jan to Mar 2027</td></tr>
+<tr><td>Apply secure coding to my own work</td><td>Review one of my course projects against the OWASP Top 10 and fix what I find</td><td>Before and after code in a public repository</td><td>Mar to May 2027</td></tr>
+<tr><td>Build security fundamentals</td><td>Study for and sit the ISC2 Certified in Cybersecurity exam</td><td>CC certificate</td><td>Jun to Aug 2027</td></tr>
+<tr><td>Learn security tooling</td><td>Practise Burp Suite and OWASP ZAP on my own test applications only</td><td>Screenshots and a sample vulnerability report</td><td>Jun to Sep 2027</td></tr>
+<tr><td>Automate security checks</td><td>Add dependency and code scanning to a GitHub repository using GitHub Actions</td><td>Working workflow file and scan results</td><td>Oct to Dec 2027</td></tr>
+<tr><td>Gain practical experience</td><td>Apply for an industrial training placement in software development or application security</td><td>Offer letter and supervisor feedback</td><td>Before internship period</td></tr>
+<tr><td>Prove industry-level knowledge</td><td>Prepare for CompTIA Security+</td><td>Security+ certificate</td><td>Within 2028</td></tr>
+<tr><td>Build a professional presence</td><td>Publish a portfolio on GitHub, create a LinkedIn profile, attend university or local security events</td><td>Profile links and event attendance</td><td>From Feb 2027, ongoing</td></tr>
+</table></div>
+<p class="note"><span class="fill">[Replace the timeline with dates that match your real semester and internship schedule.]</span></p>
+</section>
+
+<section id="reflection">
+<h2>Personal reflection</h2>
+<p class="note">This is a draft based on what you told me. Rewrite each answer in your own words; the rubric rewards honest, personal reflection.</p>
+<h3>What I learned about my selected career</h3>
+<p>I used to think that secure development was a task for security teams. Researching the role showed me that developers write the code where most vulnerabilities start, so security has to be part of everyday development. <span class="fill">[Add one surprising thing you found.]</span></p>
+<h3>How my understanding of network security changed</h3>
+<p>Before CSA30203 I thought network security was mainly about firewalls and routers. Now I see that the web applications I build send logins, sessions and personal data across the network, so decisions like using HTTPS, setting cookie flags and limiting database access are network security decisions too. <span class="fill">[Mention a specific lab or topic that changed your view.]</span></p>
+<h3>Existing skills that could help me enter this career</h3>
+<p>My database and web development knowledge helps most, because I already understand how applications store and serve data. These are the same places where security flaws appear.</p>
+<h3>My most important competency gap</h3>
+<p>Hands-on secure coding and security testing. I have studied how to build applications but have not yet practised attacking or defending one, and I hold no security certification. Until I do the labs, my knowledge is theoretical.</p>
+<h3>The first action I am committed to</h3>
+<p>In January 2027 I will start the PortSwigger Web Security Academy and complete the Apprentice labs for SQL injection, XSS and access control. I will then use what I learn to check one of my own course projects.</p>
+</section>
+
+<section id="evidence">
+<h2>Supporting evidence and references</h2>
+<h3>Job advertisements reviewed</h3>
+<p>I reviewed five advertisements on 16 December 2026 to see what employers ask for. Two are close to my starting point and three show where the career leads. <span class="fill">[Add a screenshot of each advertisement.]</span></p>
+<div class="tw"><table>
+<tr><th>Advertisement</th><th>What it asks for</th><th>My match</th></tr>
+<tr><td><a href="https://my.jobstreet.com/job/95040308">Software Developer</a> (JobStreet)</td><td>PHP frameworks, JavaScript front-end tools, Python, MySQL or PostgreSQL, Git, Docker, and use of AI coding tools.</td><td>I have PHP, JavaScript, Python, MySQL and Git. I lack frameworks and Docker.</td></tr>
+<tr><td><a href="https://www.linkedin.com/jobs/view/4495004236/">Fullstack Developer</a>, EPF Malaysia (Kota Damansara, hybrid, LinkedIn)</td><td>Building web, back-end and mobile applications with Angular, Java Spring Boot and React Native. Secure REST APIs with authentication, authorisation and security tokens. Databases (MSSQL, Oracle, MySQL, MongoDB), CI/CD with Jenkins and Git, Agile work with JIRA, and clear documentation. It also asks for a computer science or IT degree with a CGPA of at least 3.0, Malaysian citizenship, a pass in Malay at SPM level, and four to seven years of experience.</td><td>I have HTML, CSS, JavaScript, MySQL and Git. I lack Angular, Java Spring Boot, React Native, Jenkins and the years of experience, so this is a later career step. The role names secure coding, API security and authentication directly, which supports my choice of Secure Software Developer. <span class="fill">[Confirm your CGPA against the 3.0 minimum.]</span></td></tr>
+<tr><td><a href="https://www.linkedin.com/jobs/view/4502109095/">Junior Java Backend Engineer</a>, Smilepayz (Kuala Lumpur, LinkedIn)</td><td>A computer science or software engineering degree and three years of Java experience. Skills in Java multithreading, distributed systems, caching, message queues and search, frameworks such as Spring Boot, MyBatis and Dubbo, Redis and Elasticsearch, and MySQL design and tuning. Payment or fintech experience is preferred, and testing experience is an advantage.</td><td>My degree and MySQL knowledge fit. I lack Java, the frameworks, Redis, distributed systems and the three years of experience, even though the title says “junior”. As a payment company, security of financial data is likely to be a major concern, which links to my chosen career.</td></tr>
+<tr><td><a href="https://www.linkedin.com/jobs/view/4500170096/">Software Development Engineer</a>, Intel (Penang, LinkedIn)</td><td>A computer science, software or related engineering degree with two or more years of industry experience. Full-stack development of web and standalone applications connected to enterprise data, working with network, database and information security teams to deliver secure, production-ready software, Agile delivery, testing and release management, use of AI coding tools such as GitHub Copilot, and clear communication.</td><td>My degree, web development, database skills and teamwork fit. I lack the two years of industry experience, which an internship can start to build. The role works directly with information security and network teams, which links to my chosen career.</td></tr>
+<tr><td><a href="https://my.hiredly.com/jobs/jobs-malaysia-tricor-group-job-senior-security-engineer">Senior Security Engineer</a>, Tricor Group</td><td>Secure software lifecycle and threat modelling, plus assessing AI and LLM risks such as prompt injection using the OWASP LLM Top 10.</td><td>Relevant to my AI-based final year project.</td></tr>
+</table></div>
+<p>Common pattern: even advertisements with “junior” in the title ask for years of experience, so internships and real projects will matter. The EPF advertisement names API security and authentication, Intel expects developers to work with network and information security teams, and Smilepayz is a payment company where protecting financial data is critical. This matches the gaps in my skills table and is why my plan starts with web security labs.</p>
+<h3>My own evidence</h3>
+<ul>
+<li>GitHub profile: <span class="fill">[link]</span></li>
+<li>LinkedIn profile: <span class="fill">[link]</span></li>
+<li>Course projects and CV: <span class="fill">[links or screenshots]</span></li>
+<li>Certificates: none yet. This is listed as a gap in my plan.</li>
+</ul>
+<h3>References</h3>
+<ul>
+<li>OWASP Foundation. <i>OWASP Top 10 Web Application Security Risks.</i> <a href="https://owasp.org/www-project-top-ten/">owasp.org/www-project-top-ten</a></li>
+<li>OWASP Foundation. <i>Application Security Verification Standard (ASVS).</i> <a href="https://owasp.org/www-project-application-security-verification-standard/">owasp.org</a></li>
+<li>OWASP Foundation. <i>OWASP Top 10 for Large Language Model Applications.</i> <a href="https://genai.owasp.org/">genai.owasp.org</a></li>
+<li>ISC2. <i>Certified in Cybersecurity (CC)</i> and <i>CSSLP.</i> <a href="https://www.isc2.org/">isc2.org</a></li>
+<li>CompTIA. <i>Security+ certification.</i> <a href="https://www.comptia.org/">comptia.org</a></li>
+<li>PortSwigger. <i>Web Security Academy.</i> <a href="https://portswigger.net/web-security">portswigger.net/web-security</a></li>
+<li>NIST. <i>Secure Software Development Framework (SP 800-218).</i> <a href="https://csrc.nist.gov/">csrc.nist.gov</a></li>
+<li>Government of Malaysia. <i>Cyber Security Act 2024 (Act 854)</i> and <i>Personal Data Protection Act 2010</i>, as amended. Check the official Malaysian government sources for the current text.</li>
+</ul>
+<p class="note"><span class="fill">[Before submitting, open each link, check the access date, and format the list in the citation style your lecturer requires.]</span></p>
+</section>
+<footer>Muhammad Luqman Afif bin Mohamad Adha · UniSZA · CSA30203 Special Topics in Computer Network Security · Individual e-Portfolio</footer>
+</main>
+</div>
+</body>
+</html>
