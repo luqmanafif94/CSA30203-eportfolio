@@ -49,6 +49,10 @@ th{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;backgr
 .maj{color:#b42318}
 ol.steps{padding-left:20px}
 a{color:var(--accent)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}
+.shots figure{margin:0;font-size:14px;color:var(--mute)}
+.shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:3px;display:block}
+.shots figcaption{padding-top:6px}
 footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 @media(max-width:820px){.wrap{grid-template-columns:1fr;gap:12px}nav{position:static;display:flex;flex-wrap:wrap;gap:4px 14px}nav b{width:100%;margin-bottom:4px}nav a{border:0;padding:2px 0}section{padding:22px 18px}dl{grid-template-columns:1fr}}
 </style>
@@ -63,7 +67,7 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <header class="hero">
 <h1>From building web systems to making them hard to break.</h1>
 <p>I am a software development student at UniSZA. This portfolio explores how network security shapes the career of a Secure Software Developer and sets out how I will prepare for it.</p>
-<p class="note">Draft: text highlighted like <span class="fill">[this]</span> needs your own details before submission.</p>
+
 </header>
 
 <section id="about">
@@ -74,16 +78,16 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <dt>University</dt><dd>Universiti Sultan Zainal Abidin (UniSZA)</dd>
 <dt>Programme</dt><dd>Bachelor of Computer Science (Software Development) with Honours, a 3.5-year programme</dd>
 <dt>Current year</dt><dd>Year 3, Semester 5</dd>
-<dt>Final year project</dt><dd>AI-Powered Past Year Question Answering Assistant</dd>
+<dt>Final year project</dt><dd>AI-Powered Past Year Question Answering Assistant (currently at the proposal stage)</dd>
 </dl>
-<p>I study software development at UniSZA. My courses so far cover programming, databases, web development and, this semester, CSA30203 Special Topics in Computer Network Security. I have not worked in industry yet, so my experience comes from coursework and assignments: designing and querying databases and building web pages and applications <span class="fill">[name one or two real course projects]</span>.</p>
+<p>I study software development at UniSZA. My courses so far cover programming, databases, web development and, this semester, CSA30203 Special Topics in Computer Network Security. I have not worked in industry yet, so my experience comes from coursework and assignments: designing and querying databases and building web pages and applications. My main project so far is a Meeting Room Booking System, which I built individually in Semester 4 using PHP and MySQL. My final year project is at the proposal stage. I also worked in a team of three on a software development workshop project, a system that suggests recipes from the ingredients available in the kitchen.</p>
 <h3>My final year project</h3>
 <p>My final year project is the <b>AI-Powered Past Year Question Answering Assistant</b>, a web-based system for students of the Faculty of Informatics and Computing (FIK), UniSZA. Students upload past year exam questions as PDF files or type them in. The AI then identifies keywords, command words, requirements and mark allocation, and gives step-by-step answering techniques, suggested answer structures and sample answers. A Shared Question History feature lets students save and share questions with their AI-generated guides, and other FIK students can search and learn from them. An administrator manages users and reviews shared content to keep the collection reliable. The aim is to improve exam preparation and encourage knowledge sharing among FIK students.</p>
 <p>I enjoy work where I design how data is stored and how an application behaves, then check that it works. CSA30203 showed me a side I had not considered: the same systems I build are the ones attackers probe. My initial aspiration is to become a software developer who writes secure code by default.</p>
 <div class="cards">
 <div class="card"><h3>Interests</h3><p>Software development, web applications, databases, secure coding.</p></div>
 <div class="card"><h3>Technical skills</h3><p>Languages: HTML, CSS, JavaScript, PHP, Python. Database: MySQL and SQL. Tools: VS Code and Git. Also networking basics from CSA30203.</p></div>
-<div class="card"><h3>Personal skills</h3><p>Problem solving, teamwork in group assignments, learning new tools independently. <span class="fill">[keep only what is true for you]</span></p></div>
+<div class="card"><h3>Personal skills</h3><p>Problem solving, teamwork in group assignments, learning new tools independently.</p></div>
 <div class="card"><h3>Work I enjoy</h3><p>Building features, tracing why something fails, and improving it.</p></div>
 </div>
 </section>
@@ -143,7 +147,9 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <tr><td>Administrator role</td><td>Students reaching admin functions, or admin accounts being taken over</td><td>Role-based access control checked on the server for every request</td></tr>
 <tr><td>AI service connection</td><td>Leaked API keys, questions sent to a third party, prompt injection in uploaded text</td><td>Keep keys on the server only, send only what is needed, treat uploaded text as untrusted input</td></tr>
 </table></div>
-<p>I have not yet tested my project against these risks. Doing so is the first practical step in my development plan.</p>
+<p>My final year project is still at the proposal stage, so I can build these controls in from the start instead of fixing problems later. This is the first practical step in my development plan.</p>
+<h3>Security in my Meeting Room Booking System</h3>
+<p>My Semester 4 Meeting Room Booking System (PHP and MySQL) already includes some security measures: passwords are hashed with PHP’s password_hash function, the admin pages require a login, sessions expire after a set time, and database queries are protected against SQL injection. The system is hosted online as FlexiSpace, but its source code is not in a repository yet. Once I recover it, I will test it against the OWASP Top 10 to confirm that these protections work and to find what is still weak. If I cannot recover it, I will rebuild a small version and test that instead.</p>
 </section>
 
 <section id="future">
@@ -161,17 +167,17 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 
 <section id="skills">
 <h2>My transferable skills and competency gaps</h2>
-<p>I rated myself honestly against the requirements in the previous sections. <span class="fill">[Adjust each rating and evidence line to what you can really show.]</span></p>
+<p>I rated myself honestly against the requirements in the previous sections.</p>
 <div class="tw"><table>
 <tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr>
-<tr><td>Programming</td><td>Intermediate</td><td>Programming courses and assignments <span class="fill">[project]</span></td><td class="g minor">Minor</td><td>Practise writing secure code, not only working code</td></tr>
-<tr><td>Web development</td><td>Intermediate</td><td>Web course project <span class="fill">[project / GitHub link]</span></td><td class="g minor">Minor</td><td>Learn sessions, cookies, CORS and CSP</td></tr>
-<tr><td>Database and SQL</td><td>Intermediate</td><td>Database course and design work</td><td class="g minor">Minor</td><td>Prepared statements, roles and privileges, encryption</td></tr>
+<tr><td>Programming</td><td>Intermediate</td><td>Programming courses and assignments; Meeting Room Booking System (Semester 4, PHP)</td><td class="g minor">Minor</td><td>Practise writing secure code, not only working code</td></tr>
+<tr><td>Web development</td><td>Intermediate</td><td>Meeting Room Booking System (Semester 4, individual project, PHP and MySQL); final year project (proposal stage)</td><td class="g minor">Minor</td><td>Learn sessions, cookies, CORS and CSP</td></tr>
+<tr><td>Database and SQL</td><td>Intermediate</td><td>Database course; MySQL database in my Meeting Room Booking System</td><td class="g minor">Minor</td><td>Prepared statements, roles and privileges, encryption</td></tr>
 <tr><td>Networking basics</td><td>Basic</td><td>CSA30203 lectures and labs</td><td class="g mod">Moderate</td><td>TLS in practice, packet analysis, HTTP in depth</td></tr>
-<tr><td>Teamwork and communication</td><td>Developing</td><td>Group assignments <span class="fill">[example]</span></td><td class="g mod">Moderate</td><td>Code review practice, writing clear technical notes</td></tr>
-<tr><td>Secure coding and OWASP Top 10</td><td>Beginner</td><td>Introduced in CSA30203 only</td><td class="g maj">Major</td><td>Hands-on labs and fixing real vulnerabilities</td></tr>
+<tr><td>Teamwork and communication</td><td>Developing</td><td>Software development workshop: team of three building a recipe suggestion system</td><td class="g mod">Moderate</td><td>Code review practice, writing clear technical notes</td></tr>
+<tr><td>Secure coding and OWASP Top 10</td><td>Beginner</td><td>Password hashing, admin login, session expiry and SQL injection protection in my Meeting Room Booking System; introduced to the wider topic in CSA30203</td><td class="g maj">Major</td><td>Hands-on labs and fixing real vulnerabilities</td></tr>
 <tr><td>Security testing tools (Burp Suite, ZAP)</td><td>None</td><td>None yet</td><td class="g maj">Major</td><td>Learn the tools and test my own projects</td></tr>
-<tr><td>Git, CI/CD and dependency scanning</td><td>Basic (Git only)</td><td>Use of Git in my projects <span class="fill">[GitHub repository link]</span></td><td class="g mod">Moderate</td><td>Set up automated scans in a repository</td></tr>
+<tr><td>Git, CI/CD and dependency scanning</td><td>Basic (Git only)</td><td>Use of Git; my portfolio repository on <a href="https://github.com/luqmanafif94/CSA30203-eportfolio">GitHub</a></td><td class="g mod">Moderate</td><td>Set up automated scans in a repository</td></tr>
 <tr><td>Security certification</td><td>None</td><td>None yet</td><td class="g maj">Major</td><td>ISC2 CC, then CompTIA Security+</td></tr>
 </table></div>
 </section>
@@ -181,8 +187,9 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <p>Every action targets a gap from the table above. The timeline begins in January 2027.</p>
 <div class="tw"><table>
 <tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th></tr>
+<tr><td>Put my earlier work on GitHub</td><td>Recover the FlexiSpace source code from the hosting and upload it with a README, after removing passwords and personal data. If it cannot be recovered, rebuild a small version with the same protections</td><td>Public repository with README</td><td>Jan to Feb 2027</td></tr>
 <tr><td>Learn to find and fix web vulnerabilities</td><td>Complete the Apprentice-level labs on SQL injection, XSS and access control in the free PortSwigger Web Security Academy</td><td>Lab completion record and short write-ups on GitHub</td><td>Jan to Mar 2027</td></tr>
-<tr><td>Apply secure coding to my own work</td><td>Review one of my course projects against the OWASP Top 10 and fix what I find</td><td>Before and after code in a public repository</td><td>Mar to May 2027</td></tr>
+<tr><td>Apply secure coding to my own work</td><td>Add a security requirements checklist based on the OWASP Top 10 to my final year project and apply it while building. Test my booking system against the same list and fix what I find</td><td>Checklist in my project repository, before and after code for the booking system, and the results of testing the finished features</td><td>Mar to May 2027</td></tr>
 <tr><td>Build security fundamentals</td><td>Study for and sit the ISC2 Certified in Cybersecurity exam</td><td>CC certificate</td><td>Jun to Aug 2027</td></tr>
 <tr><td>Learn security tooling</td><td>Practise Burp Suite and OWASP ZAP on my own test applications only</td><td>Screenshots and a sample vulnerability report</td><td>Jun to Sep 2027</td></tr>
 <tr><td>Automate security checks</td><td>Add dependency and code scanning to a GitHub repository using GitHub Actions</td><td>Working workflow file and scan results</td><td>Oct to Dec 2027</td></tr>
@@ -190,44 +197,64 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <tr><td>Prove industry-level knowledge</td><td>Prepare for CompTIA Security+</td><td>Security+ certificate</td><td>Within 2028</td></tr>
 <tr><td>Build a professional presence</td><td>Publish a portfolio on GitHub, create a LinkedIn profile, attend university or local security events</td><td>Profile links and event attendance</td><td>From Feb 2027, ongoing</td></tr>
 </table></div>
-<p class="note"><span class="fill">[Replace the timeline with dates that match your real semester and internship schedule.]</span></p>
+
 </section>
 
 <section id="reflection">
 <h2>Personal reflection</h2>
-<p class="note">This is a draft based on what you told me. Rewrite each answer in your own words; the rubric rewards honest, personal reflection.</p>
+
 <h3>What I learned about my selected career</h3>
-<p>I used to think that secure development was a task for security teams. Researching the role showed me that developers write the code where most vulnerabilities start, so security has to be part of everyday development. <span class="fill">[Add one surprising thing you found.]</span></p>
+<p>I used to think that secure development was a task for security teams. Researching the role showed me that developers write the code where most vulnerabilities start, so security has to be part of everyday development. What surprised me most was that the job advertisements I read, such as the EPF one, ask for API security, authentication and secure coding even in normal developer roles, not only in security jobs.</p>
 <h3>How my understanding of network security changed</h3>
-<p>Before CSA30203 I thought network security was mainly about firewalls and routers. Now I see that the web applications I build send logins, sessions and personal data across the network, so decisions like using HTTPS, setting cookie flags and limiting database access are network security decisions too. <span class="fill">[Mention a specific lab or topic that changed your view.]</span></p>
+<p>Before CSA30203 I thought network security was mainly about firewalls and routers. Now I see that the web applications I build send logins, sessions and personal data across the network, so decisions like using HTTPS, setting cookie flags and limiting database access are network security decisions too. This also made me look at my own FlexiSpace system differently, because it handles logins and bookings over the network.</p>
 <h3>Existing skills that could help me enter this career</h3>
-<p>My database and web development knowledge helps most, because I already understand how applications store and serve data. These are the same places where security flaws appear.</p>
+<p>My PHP, MySQL and web development skills help most. In FlexiSpace I used password hashing, an admin login, session expiry and protection against SQL injection, so I already have a small start in secure coding. I also worked in a team of three on a software development workshop, which gave me some experience of teamwork.</p>
 <h3>My most important competency gap</h3>
-<p>Hands-on secure coding and security testing. I have studied how to build applications but have not yet practised attacking or defending one, and I hold no security certification. Until I do the labs, my knowledge is theoretical.</p>
+<p>Hands-on secure coding and security testing. I have studied how to build applications and used a few basic protections, but I have not yet tested an application against real attacks, and I hold no security certification. Until I do the labs, my knowledge is theoretical.</p>
 <h3>The first action I am committed to</h3>
-<p>In January 2027 I will start the PortSwigger Web Security Academy and complete the Apprentice labs for SQL injection, XSS and access control. I will then use what I learn to check one of my own course projects.</p>
+<p>In January 2027 I will start the PortSwigger Web Security Academy and complete the Apprentice labs for SQL injection, XSS and access control. I will then use what I learn to check my FlexiSpace system and write down what I find. I chose this first because it is free and I can start it right away.</p>
 </section>
 
 <section id="evidence">
 <h2>Supporting evidence and references</h2>
 <h3>Job advertisements reviewed</h3>
-<p>I reviewed five advertisements on 16 December 2026 to see what employers ask for. Two are close to my starting point and three show where the career leads. <span class="fill">[Add a screenshot of each advertisement.]</span></p>
+<p>I reviewed five advertisements on 16 December 2026 to see what employers ask for. Two are close to my starting point and three show where the career leads. Screenshots of the advertisements are shown below the table.</p>
 <div class="tw"><table>
 <tr><th>Advertisement</th><th>What it asks for</th><th>My match</th></tr>
-<tr><td><a href="https://my.jobstreet.com/job/95040308">Software Developer</a> (JobStreet)</td><td>PHP frameworks, JavaScript front-end tools, Python, MySQL or PostgreSQL, Git, Docker, and use of AI coding tools.</td><td>I have PHP, JavaScript, Python, MySQL and Git. I lack frameworks and Docker.</td></tr>
-<tr><td><a href="https://www.linkedin.com/jobs/view/4495004236/">Fullstack Developer</a>, EPF Malaysia (Kota Damansara, hybrid, LinkedIn)</td><td>Building web, back-end and mobile applications with Angular, Java Spring Boot and React Native. Secure REST APIs with authentication, authorisation and security tokens. Databases (MSSQL, Oracle, MySQL, MongoDB), CI/CD with Jenkins and Git, Agile work with JIRA, and clear documentation. It also asks for a computer science or IT degree with a CGPA of at least 3.0, Malaysian citizenship, a pass in Malay at SPM level, and four to seven years of experience.</td><td>I have HTML, CSS, JavaScript, MySQL and Git. I lack Angular, Java Spring Boot, React Native, Jenkins and the years of experience, so this is a later career step. The role names secure coding, API security and authentication directly, which supports my choice of Secure Software Developer. <span class="fill">[Confirm your CGPA against the 3.0 minimum.]</span></td></tr>
+<tr><td><a href="https://my.jobstreet.com/job/95040308">Software Developer</a>, Horecabid (Petaling, Selangor, JobStreet)</td><td>Web development with PHP frameworks (Symfony, Yii 2), Angular, React or Next.js, Python, TypeScript and JavaScript, HTML5 and Tailwind CSS, MySQL or PostgreSQL, bash scripting, Git, Docker, and AI coding tools. It also asks for RESTful APIs, object-oriented and MVC design, a diploma or degree in IT or computer science, Malaysian citizenship, two years of full-stack experience, and on-site work in Kelana Jaya.</td><td>I have HTML, CSS, JavaScript, PHP, Python, MySQL and Git, and my FlexiSpace system used PHP and MySQL. I lack the frameworks, Docker and the two years of experience. The advertisement does not mention security, so security knowledge could help me stand out.</td></tr>
+<tr><td><a href="https://www.linkedin.com/jobs/view/4495004236/">Fullstack Developer</a>, EPF Malaysia (Kota Damansara, hybrid, LinkedIn)</td><td>Building web, back-end and mobile applications with Angular, Java Spring Boot and React Native. Secure REST APIs with authentication, authorisation and security tokens. Databases (MSSQL, Oracle, MySQL, MongoDB), CI/CD with Jenkins and Git, Agile work with JIRA, and clear documentation. It also asks for a computer science or IT degree with a CGPA of at least 3.0, Malaysian citizenship, a pass in Malay at SPM level, and four to seven years of experience.</td><td>I have HTML, CSS, JavaScript, MySQL and Git. I lack Angular, Java Spring Boot, React Native, Jenkins and the years of experience, so this is a later career step. The role names secure coding, API security and authentication directly, which supports my choice of Secure Software Developer. My CGPA is above the 3.0 minimum.</td></tr>
 <tr><td><a href="https://www.linkedin.com/jobs/view/4502109095/">Junior Java Backend Engineer</a>, Smilepayz (Kuala Lumpur, LinkedIn)</td><td>A computer science or software engineering degree and three years of Java experience. Skills in Java multithreading, distributed systems, caching, message queues and search, frameworks such as Spring Boot, MyBatis and Dubbo, Redis and Elasticsearch, and MySQL design and tuning. Payment or fintech experience is preferred, and testing experience is an advantage.</td><td>My degree and MySQL knowledge fit. I lack Java, the frameworks, Redis, distributed systems and the three years of experience, even though the title says “junior”. As a payment company, security of financial data is likely to be a major concern, which links to my chosen career.</td></tr>
 <tr><td><a href="https://www.linkedin.com/jobs/view/4500170096/">Software Development Engineer</a>, Intel (Penang, LinkedIn)</td><td>A computer science, software or related engineering degree with two or more years of industry experience. Full-stack development of web and standalone applications connected to enterprise data, working with network, database and information security teams to deliver secure, production-ready software, Agile delivery, testing and release management, use of AI coding tools such as GitHub Copilot, and clear communication.</td><td>My degree, web development, database skills and teamwork fit. I lack the two years of industry experience, which an internship can start to build. The role works directly with information security and network teams, which links to my chosen career.</td></tr>
 <tr><td><a href="https://my.hiredly.com/jobs/jobs-malaysia-tricor-group-job-senior-security-engineer">Senior Security Engineer</a>, Tricor Group</td><td>Secure software lifecycle and threat modelling, plus assessing AI and LLM risks such as prompt injection using the OWASP LLM Top 10.</td><td>Relevant to my AI-based final year project.</td></tr>
 </table></div>
+<div class="shots">
+<figure><a href="Horecabid.png"><img src="Horecabid.png" alt="Screenshot of the Horecabid job advertisement" loading="lazy"></a><figcaption>Horecabid, Software Developer</figcaption></figure>
+<figure><a href="epfMalaysia.png"><img src="epfMalaysia.png" alt="Screenshot of the LinkedIn advertisement for Fullstack Developer at EPF Malaysia" loading="lazy"></a><figcaption>EPF Malaysia, Fullstack Developer</figcaption></figure>
+<figure><a href="smilePayz.png"><img src="smilePayz.png" alt="Screenshot of the LinkedIn advertisement for Junior Java Backend Engineer at Smilepayz" loading="lazy"></a><figcaption>Smilepayz, Junior Java Backend Engineer</figcaption></figure>
+<figure><a href="intel.png"><img src="intel.png" alt="Screenshot of the LinkedIn advertisement for Software Development Engineer at Intel" loading="lazy"></a><figcaption>Intel, Software Development Engineer</figcaption></figure>
+<figure><a href="tricorGroup.png"><img src="tricorGroup.png" alt="Screenshot of the Tricor Group Senior Security Engineer advertisement" loading="lazy"></a><figcaption>Tricor Group, Senior Security Engineer</figcaption></figure>
+</div>
 <p>Common pattern: even advertisements with “junior” in the title ask for years of experience, so internships and real projects will matter. The EPF advertisement names API security and authentication, Intel expects developers to work with network and information security teams, and Smilepayz is a payment company where protecting financial data is critical. This matches the gaps in my skills table and is why my plan starts with web security labs.</p>
 <h3>My own evidence</h3>
 <ul>
-<li>GitHub profile: <span class="fill">[link]</span></li>
-<li>LinkedIn profile: <span class="fill">[link]</span></li>
-<li>Course projects and CV: <span class="fill">[links or screenshots]</span></li>
+<li>GitHub profile: <a href="https://github.com/luqmanafif94">github.com/luqmanafif94</a></li>
+<li>LinkedIn profile: <a href="https://www.linkedin.com/in/luqman-afif-884828456/">linkedin.com/in/luqman-afif-884828456</a></li>
+<li>FlexiSpace, my Meeting Room Booking System: Semester 4 individual project using PHP and MySQL, with user login and sign-up, room booking with admin approval, and schedule status checking. <a href="https://meetingroombooking.univ.work/final_project/">Open the live system</a>. Screenshots are shown below.</li>
+<li>Software development workshop: a team of three built a system that suggests recipes from the ingredients available in the kitchen.</li>
+<li>Final year project: at the proposal stage, so there is no code yet. I will add the repository as I build it.</li>
 <li>Certificates: none yet. This is listed as a gap in my plan.</li>
 </ul>
+<h3>LinkedIn profile</h3>
+<div class="shots" style="max-width:520px">
+<figure><a href="linkedin.png"><img src="linkedin.png" alt="Screenshot of my LinkedIn profile" loading="lazy"></a><figcaption>My LinkedIn profile</figcaption></figure>
+</div>
+<h3>FlexiSpace screenshots</h3>
+<div class="shots">
+<figure><a href="1.png"><img src="1.png" alt="FlexiSpace home page" loading="lazy"></a><figcaption>FlexiSpace, home page</figcaption></figure>
+<figure><a href="2.png"><img src="2.png" alt="FlexiSpace login page" loading="lazy"></a><figcaption>FlexiSpace, login page</figcaption></figure>
+<figure><a href="3.png"><img src="3.png" alt="FlexiSpace admin approval page" loading="lazy"></a><figcaption>FlexiSpace, admin approval</figcaption></figure>
+<figure><a href="4.png"><img src="4.png" alt="FlexiSpace room booking page" loading="lazy"></a><figcaption>FlexiSpace, room booking</figcaption></figure>
+</div>
 <h3>References</h3>
 <ul>
 <li>OWASP Foundation. <i>OWASP Top 10 Web Application Security Risks.</i> <a href="https://owasp.org/www-project-top-ten/">owasp.org/www-project-top-ten</a></li>
@@ -239,7 +266,6 @@ footer{color:var(--mute);font-size:14px;padding:6px 4px 30px}
 <li>NIST. <i>Secure Software Development Framework (SP 800-218).</i> <a href="https://csrc.nist.gov/">csrc.nist.gov</a></li>
 <li>Government of Malaysia. <i>Cyber Security Act 2024 (Act 854)</i> and <i>Personal Data Protection Act 2010</i>, as amended. Check the official Malaysian government sources for the current text.</li>
 </ul>
-<p class="note"><span class="fill">[Before submitting, open each link, check the access date, and format the list in the citation style your lecturer requires.]</span></p>
 </section>
 <footer>Muhammad Luqman Afif bin Mohamad Adha · UniSZA · CSA30203 Special Topics in Computer Network Security · Individual e-Portfolio</footer>
 </main>
